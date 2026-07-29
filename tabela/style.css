@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap');
+
+table {
+    border-collapse: collapse;
+    width: auto;
+}
+
+th {
+    border: 2px solid black;
+     padding: 1rem;
+}
+
+thead {
+    background-color: burlywood;
+    font-family: "Edu VIC WA NT Hand", cursive;
+}
+
+.linhalanche {
+    background-color: rgb(189, 189, 189);
+}
+
+.matematica {
+    color: brown;
+}
+
+.artes {
+    color: blueviolet;
+}
+
+.quim {
+    color: coral;
+}
+
+.fis {
+    color: blue;
+}
+
+#ed {
+    color: rgb(66, 116, 16);
+}
+
+.port {
+    color: cadetblue;
+}
+
+.ing {
+    color: darkslategray;
+}
